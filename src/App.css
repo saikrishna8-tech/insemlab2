@@ -1,0 +1,84 @@
+.container {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+.box {
+  background: #ffffff;
+  border: 1px solid #dcdcdc;
+  border-radius: 6px;
+  padding: 16px;
+  margin-bottom: 20px;
+}
+
+.task-form {
+  display: flex;
+  gap: 10px;
+}
+
+.task-form input {
+  flex: 1;
+  padding: 10px;
+  border: 1px solid #bdbdbd;
+  border-radius: 4px;
+}
+
+.task-form button,
+.actions button {
+  padding: 8px 12px;
+  border: 1px solid #999;
+  border-radius: 4px;
+  background: #f2f2f2;
+  cursor: pointer;
+}
+
+.task-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.task-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  padding: 12px 0;
+  border-bottom: 1px solid #e5e5e5;
+}
+
+.task-item:last-child {
+  border-bottom: none;
+}
+
+.task-item p {
+  margin: 4px 0 0;
+  color: #666;
+  font-size: 14px;
+}
+
+.actions {
+  display: flex;
+  gap: 8px;
+}
+
+.completed {
+  text-decoration: line-through;
+  color: #777;
+}
+
+@media (max-width: 700px) {
+  .task-form,
+  .task-item,
+  .actions {
+    display: block;
+  }
+
+  .task-form input,
+  .task-form button,
+  .actions button {
+    width: 100%;
+    margin-top: 10px;
+  }
+}
